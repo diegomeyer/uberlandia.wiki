@@ -1,6 +1,7 @@
 # Uberlandia
 
 Sistema que permite que o usuário consulte a aceptabilidade de um determinado assunto em uma determinada região.
+
 ![smiles](http://www.codeproject.com/KB/android/823864/social_sentiment_logo.png)
 ## Índice
  
