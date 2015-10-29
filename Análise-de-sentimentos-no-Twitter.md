@@ -1,6 +1,6 @@
 # Análise de sentimentos no Twitter
 
-Existem algumas alternativas para a mineração de dados do Twitter
+O propósito desta etapa é estar preparado para classificar automaticamente um tweet como positivo ou negativo, sentimentalmente falando. Existem algumas alternativas para a mineração de dados do Twitter
 
 ## Ferramentas úteis
 * [Sentiment analysis using Python and NLTK](http://www.laurentluce.com/posts/twitter-sentiment-analysis-using-python-and-nltk/)
