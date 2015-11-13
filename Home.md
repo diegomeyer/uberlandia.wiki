@@ -7,7 +7,7 @@ Sistema que permite que o usuário consulte a aceptabilidade de um determinado a
  
 * [Descrição](https://github.com/diegomeyer/uberlandia/wiki/Descri%C3%A7%C3%A3o-Inicial)
 * [Análise de sentimentos no Twitter](https://github.com/diegomeyer/uberlandia/wiki/An%C3%A1lise-de-sentimentos-no-Twitter)
-* GIS (Geographic Information System)
+* RESTAPI Strongloop Loopback
 * Servidor Streaming Twitter
 * Frontend web
 
