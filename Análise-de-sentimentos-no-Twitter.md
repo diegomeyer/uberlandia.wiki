@@ -8,7 +8,7 @@ O propósito desta etapa é preparar-se para classificar automaticamente um twee
 
 * [RapidMiner](https://rapidminer.com/) é uma ferramenta para aplicações de mineração de dados em geral. 
 
-* [Node sentiment](https://github.com/thisandagain/sentiment) Sentiment é um módulo Node.js que usa a lista de palavras AFINN-111 para realizar analise de sentimentos em blocos arbitrários de uma entrada de texto.
+* [Node sentiment](https://github.com/thisandagain/sentiment) é um módulo Node.js que usa a lista de palavras AFINN-111 para realizar analise de sentimentos em blocos arbitrários de uma entrada de texto.
 
 ## Base de treinamento (gringo)
 * [CSV com tweets classificados](https://docs.google.com/file/d/0B04GJPshIjmPRnZManQwWEdTZjg/edit)
