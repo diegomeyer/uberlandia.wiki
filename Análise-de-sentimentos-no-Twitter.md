@@ -12,3 +12,4 @@ O propósito desta etapa é preparar-se para classificar automaticamente um twee
 
 ## Base de treinamento (gringo)
 * [CSV com tweets classificados](https://docs.google.com/file/d/0B04GJPshIjmPRnZManQwWEdTZjg/edit)
+* AFFIN
